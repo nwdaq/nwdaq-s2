@@ -7,9 +7,9 @@ base module has no lip and the cover module has no groove (see the [module types
 
 ![Module section with details of the O-ring groove (B) and the bottom lip (C)](../assets/figures/module-section.svg)
 
-The height of the module body is the module height, a multiple of ``5 mm`` (see [module sizes](module-sizes.md)),
-and is also the stacking pitch, as the bottom face of a module rests on the top face of the module below it. A
-``1 mm`` lip protrudes from the bottom face, it is not counted in the module height.
+The height of the module body is the module height, a multiple of ``5 mm`` for intermediate modules (see
+[module sizes](module-sizes.md)), and is also the stacking pitch, as the bottom face of a module rests on the top face
+of the module below it. A ``1 mm`` lip protrudes from the bottom face, it is not counted in the module height.
 
 The top face of the module carries the O-ring groove, ``2 mm`` wide and ``2.5 mm`` deep, ``1 mm`` from the outer
 face of the wall. The bottom face carries the lip, ``1.6 mm`` wide and ``1 mm`` high, ``1.2 mm`` from the outer face

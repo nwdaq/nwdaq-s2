@@ -22,17 +22,24 @@ The stack is assembled with four socket head cap screws:
 - **Type**: ``M4`` socket head cap screws, ISO 4762 (``DIN 912``), fully or partially threaded.
 - **Material**: stainless steel, ``A4-70`` RECOMMENDED. ``A2-70`` MAY be used for modules not exposed to a corrosive
   environment.
-- **Length**: the nominal screw length ``L`` (under the head) is
+- **Length**: the nominal screw length ``L`` (under the head) is the longest standard length, in ``5 mm`` steps,
+  for which the thread engagement in the base module
 
-  ``L = H_cover + ΣH_intermediate + 5 mm``
+  ``E = L − (H_cover − C) − ΣH_intermediate``
 
-  where ``H_cover`` is the height of the cover module and ``ΣH_intermediate`` the sum of the heights of all
-  intermediate modules. With the ``4.4 mm`` deep counterbore in the cover module, the screw then engages ``9.4 mm``
-  of the thread in the base module, regardless of the stack. As the module heights are multiples of ``5 mm``, the
-  screw length is a multiple of ``5 mm`` too.
+  does not exceed the usable thread length of the base module. ``H_cover`` is the height of the cover module, ``C``
+  the depth of its counterbore and ``ΣH_intermediate`` the sum of the heights of all intermediate modules. With the
+  minimum usable thread length of ``10 mm``, the engagement is then more than ``5 mm`` for any stack.
 
-For example, a stack of a ``10 mm`` cover module, a ``20 mm`` and a ``15 mm`` intermediate module and a base module
-needs ``M4`` × ``50 mm`` screws.
+With a cover module height that is a multiple of ``5 mm`` and the RECOMMENDED ``4.4 mm`` deep counterbore, the
+screw length is simply
+
+``L = H_cover + ΣH_intermediate + 5 mm``
+
+and the screw engages ``9.4 mm`` of the thread, regardless of the stack. For example, a stack of a ``10 mm`` cover
+module, a ``20 mm`` and a ``15 mm`` intermediate module and a base module needs ``M4`` × ``50 mm`` screws. With a
+``12 mm`` cover module instead, the screw heads seat ``7.6 mm`` above the cover module bottom face, the same
+``50 mm`` screws are the longest that fit within the ``10 mm`` of thread and they engage ``7.4 mm``.
 
 The O-rings are placed in the grooves and the modules are stacked from the base module up, with their ``W`` sides
 aligned. The screws are inserted through the cover module and tightened crosswise until the module faces are in
