@@ -1,0 +1,69 @@
+[project]
+site_name = "nwdaq-s2"
+site_description = "nwDAQ-S2 platform specification"
+site_author = "Marek Koza"
+site_url = "https://doc.nwdaq.com/s2/"
+repo_url = "https://github.com/nwdaq/nwdaq-s2"
+edit_uri = "edit/master/doc/"
+docs_dir = "doc"
+site_dir = "build"
+extra_css = ["css/extra.css"]
+
+# The nav is the single source of truth for both the HTML site and the PDF
+# (SConstruct linearises it into one document). Each section is a directory
+# whose index.md is the section landing page.
+nav = [
+	{ "Introduction" = "index.md" },
+	{ "Mechanical design" = [
+		"mechanical/index.md",
+		"mechanical/module-types.md",
+		"mechanical/module-outline.md",
+		"mechanical/module-cross-section.md",
+		"mechanical/module-sizes.md",
+		"mechanical/stacking-and-sealing.md",
+		"mechanical/mounting-holes.md",
+		"mechanical/stacking-connector.md",
+		"mechanical/module-internals.md",
+		"mechanical/module-openings.md",
+		"mechanical/side-features.md",
+		"mechanical/pressure-equalization.md",
+		"mechanical/mounting.md",
+	] },
+	{ "Electrical design" = [
+		"electrical/index.md",
+	] },
+	{ "Communication protocols" = [
+		"protocols/index.md",
+	] },
+	{ "Application information" = [
+		"application/index.md",
+	] },
+	{ "Parts cross reference" = "parts.md" },
+	{ "List of abbreviations" = "abbreviations.md" },
+	{ "Contributing and feedback" = "contributing.md" },
+]
+
+# Product-line branding, consumed by the PDF build (SConstruct) for the page
+# header and available to page macros as {{ nwdaq_series }} / {{ nwdaq_series_color }}.
+# nwdaq_series_title overrides the "<series> series" label under the PDF title.
+[project.extra]
+nwdaq_series = "A stacked module platform"
+nwdaq_series_title = "A stacked module platform"
+nwdaq_series_color = "#ce5c00"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.gfm_admonition]
+[project.markdown_extensions.tables]
+# Captions are not numbered on the site: each page is built separately, so the
+# numbers would restart on every page instead of following the PDF.
+[project.markdown_extensions.pymdownx.blocks.caption]
+auto = false
+
+[project.theme]
+variant = "classic"
+# Maple Mono is bundled (doc/css/extra.css); do not load the default Google font.
+font = false
+features = [
+]

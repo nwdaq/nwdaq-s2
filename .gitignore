@@ -1,0 +1,21 @@
+# zensical documentation build
+/venv/
+/build/
+.cache/
+
+# generated product-link QR code (built by SConstruct with qrencode)
+doc/assets/qr.svg
+
+# scons documentation build (the PDF itself lands in out/<version>/)
+.sconsign.dblite
+__pycache__/
+
+# build output (the PDF lands in out/<version>/)
+/out/
+
+# FreeCAD and KiCad backups, caches and local project settings
+*.FCBak
+*-backups/
+fp-info-cache
+*.kicad_prl
+lib/*.bak

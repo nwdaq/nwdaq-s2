@@ -1,0 +1,87 @@
+/* Maple Mono (OFL, see assets/fonts/OFL.txt), bundled so the site does not
+   depend on it being installed; the PDF build embeds the same files. */
+@font-face {
+	font-family: "Maple Mono";
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+	src: local("Maple Mono Light"), url(../assets/fonts/MapleMono-Light.woff2) format("woff2");
+}
+
+@font-face {
+	font-family: "Maple Mono";
+	font-weight: 300;
+	font-style: italic;
+	font-display: swap;
+	src: local("Maple Mono Light Italic"), url(../assets/fonts/MapleMono-LightItalic.woff2) format("woff2");
+}
+
+@font-face {
+	font-family: "Maple Mono";
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+	src: local("Maple Mono Regular"), url(../assets/fonts/MapleMono-Regular.woff2) format("woff2");
+}
+
+@font-face {
+	font-family: "Maple Mono";
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+	src: local("Maple Mono Bold"), url(../assets/fonts/MapleMono-Bold.woff2) format("woff2");
+}
+
+@font-face {
+	font-family: "Maple Mono";
+	font-weight: 700;
+	font-style: italic;
+	font-display: swap;
+	src: local("Maple Mono Bold Italic"), url(../assets/fonts/MapleMono-BoldItalic.woff2) format("woff2");
+}
+
+/* The theme's text and code font variables, so the whole site (body, nav,
+   code) uses Maple Mono rather than the theme default. */
+:root {
+	--md-text-font: "Maple Mono";
+	--md-code-font: "Maple Mono";
+}
+
+/* The theme scales the root font size up with the viewport width (125 % up to
+   150 %), which makes the wide monospace font oversized on desktop monitors.
+   Keep it fixed and smaller instead; the layout is in rem and scales with it. */
+html {
+	font-size: 110%;
+}
+
+body {
+	font-family: "Maple Mono", monospace;
+	font-weight: 300;
+
+}
+
+.md-grid {
+	max-width: 150em;
+
+}
+
+.md-typeset__table {
+	width: 100%;
+	overflow-wrap: anywhere;
+
+}
+
+.subtopic {
+	font-weight: 300;
+	color: #ce5c00;
+	font-size: 140%;
+}
+
+h1 {
+	color: #904000 !important;
+}
+
+h2 {
+	border-bottom: 1px solid #888;
+}
+
