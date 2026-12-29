@@ -1,22 +1,27 @@
 # Stacking connector
 
-Stacked modules are interconnected with board-to-board connectors on their PCBs. The stacking connector is a Harting
-*har-flex* straight SMT connector with ``12`` positions in two rows of ``6``, ``1.27 mm`` pitch. Both the male and
-the female connector are available in three stacking heights. The stacking height is the distance from the PCB
+Stacked modules are interconnected with board-to-board connectors on their PCBs. The stacking connector is a straight
+SMT board-to-board connector with ``12`` positions in two rows of ``6``, ``1.27 mm`` pitch, mechanically and
+electrically compatible and intermateable with the Harting *har-flex* series. Connectors of other series with the same
+mating face, footprint, locating pegs and stacking heights (such as ERNI SMC or ept One27) MAY be used. The male and
+the female connector are each used in three stacking heights. The stacking height is the distance from the PCB
 surface to the seating plane, where the mated male and female connectors meet:
 
-|Connector  |Harting MPN         |Stacking height |PCB side |
-|-----------|--------------------|----------------|---------|
-|Male       |15 11 012 2601 000  |``1.75 mm``     |Bottom   |
-|Male       |15 12 012 2601 000  |``3.25 mm``     |Bottom   |
-|Male       |15 13 012 2601 000  |``4.85 mm``     |Bottom   |
-|Female     |15 21 012 2601 000  |``6.25 mm``     |Top      |
-|Female     |15 22 012 2601 000  |``9.05 mm``     |Top      |
-|Female     |15 23 012 2601 000  |``13.65 mm``    |Top      |
+|Connector  |Stacking height |PCB side |
+|-----------|----------------|---------|
+|Male       |``1.75 mm``     |Bottom   |
+|Male       |``3.25 mm``     |Bottom   |
+|Male       |``4.85 mm``     |Bottom   |
+|Female     |``6.25 mm``     |Top      |
+|Female     |``9.05 mm``     |Top      |
+|Female     |``13.65 mm``    |Top      |
 
 /// table-caption
 Stacking connectors
 ///
+
+Part numbers of compatible connectors from several manufacturers are listed in the
+[parts cross reference](../parts.md#stacking-connector).
 
 The female connector is placed on the top side of the module PCB and the male connector on the bottom side, both at
 the same position. The male connector of a module mates with the female connector of the module below it. The base
@@ -64,7 +69,7 @@ with right angle connectors, or several PCBs. The base module only carries the f
 only the male connector, so their height is not limited by the connector combinations.
 
 The cross sections below show the connectors in a ``10 mm`` high module with a horizontal ``1.6 mm`` PCB (from the
-Harting 3D models, sectioned through the contacts) and in a ``30 mm`` high module with a small vertical PCB carrying
+manufacturer 3D models, sectioned through the contacts) and in a ``30 mm`` high module with a small vertical PCB carrying
 right angle connectors. The vertical PCB is placed on the ``W`` side of the connectors, in the ``1.3 mm`` space left
 between the connector bodies and the compartment wall. A ``1.2 mm`` thick PCB glued to the wall is RECOMMENDED. The
 connectors of the modules above and below are dashed.
